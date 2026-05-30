@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Voice Interview Bot</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🎤 AI Voice Interview Bot</h1>
+
+        <p class="subtitle">
+            Ask me interview questions using your voice
+        </p>
+
+        <button id="startBtn">
+            🎙️ Start Speaking
+        </button>
+
+        <div class="status">
+            <p id="statusText">
+                Click the button and start speaking...
+            </p>
+        </div>
+
+        <div class="chat-box">
+
+            <div class="message user-message">
+                <h3>You</h3>
+                <p id="userText"></p>
+            </div>
+
+            <div class="message bot-message">
+                <h3>AI Bot</h3>
+                <p id="botText"></p>
+            </div>
+
+        </div>
+
+        <h2>Conversation History</h2>
+
+        <div id="history">
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
